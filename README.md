@@ -19,7 +19,6 @@ I'm exploring different research directions in AI, including:
 - Large Language Models (LLMs) and Natural Language Processing (NLP)
 - Deep Learning
 - Reinforcement Learning
-- Medical Image Analysis
 
 I'm interested in understanding the foundations of these areas, 
 investigating their underlying methods, and exploring research 
@@ -34,6 +33,9 @@ problems through practical implementations and experiments.
 - Experimental Evaluation and Reproducible Implementations
 
 ## 🚀 Selected Projects
+
+- **[REINFORCE reward aggregation under reward noise](https://github.com/Mobina-Zangooie/reinforce-reward-aggregation-noise)**
+  A controlled experiment on how robust `mean`, `median` and `winsorized` reward aggregation are in REINFORCE (CartPole-v1) when the reward the learner sees is corrupted upwards. 60 runs (3 rules x 4 noise levels x 5 seeds), always evaluated on the clean reward. In this setup, winsorizing helped only at 10% noise and the median baseline did not help. Python, PyTorch, Gymnasium.
 
 - [A* Maze Pathfinding](https://github.com/Mobina-Zangooie/astar-maze-pathfinding)
   — Heuristic search and cost-based pathfinding.
