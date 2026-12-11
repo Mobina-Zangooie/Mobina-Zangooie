@@ -37,16 +37,16 @@ problems through practical implementations and experiments.
 - **[REINFORCE reward aggregation under reward noise](https://github.com/Mobina-Zangooie/reinforce-reward-aggregation-noise)**
   A controlled experiment on how robust `mean`, `median` and `winsorized` reward aggregation are in REINFORCE (CartPole-v1) when the reward the learner sees is corrupted upwards. 60 runs (3 rules x 4 noise levels x 5 seeds), always evaluated on the clean reward. In this setup, winsorizing helped only at 10% noise and the median baseline did not help. Python, PyTorch, Gymnasium.
 
-- [A* Maze Pathfinding](https://github.com/Mobina-Zangooie/astar-maze-pathfinding)
+- **[A* Maze Pathfinding](https://github.com/Mobina-Zangooie/astar-maze-pathfinding)**
   — Heuristic search and cost-based pathfinding.
 
-- [Text-to-Speech with gTTS](https://github.com/Mobina-Zangooie/text-to-speech-gtts)
+- **[Text-to-Speech with gTTS](https://github.com/Mobina-Zangooie/text-to-speech-gtts)**
   — A Python application that converts text into speech.
 
-- [Python Dictionary](https://github.com/Mobina-Zangooie/python-dictionary)
+- **[Python Dictionary](https://github.com/Mobina-Zangooie/python-dictionary)**
   — An English–Persian dictionary application built with Python and Tkinter.
 
-- [AI Presentations](https://github.com/Mobina-Zangooie/ai-presentations)
+- **[AI Presentations](https://github.com/Mobina-Zangooie/ai-presentations)**
   — Academic presentations on computer vision and autonomous vehicles.
 
 ## 🎯 Current Goals
